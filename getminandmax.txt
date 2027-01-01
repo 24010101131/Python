@@ -1,0 +1,2 @@
+maximum num is =100
+minimum num is =30

@@ -1,0 +1,4 @@
+len of contrent is =82
+len of line is =5
+len of word is =9
+len of characters is =74

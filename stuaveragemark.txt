@@ -1,0 +1,5 @@
+rollno:101 name:hepin marks:[100, 100, 99] average:99.67
+rollno:102 name:jay marks:[10, 20, 30] average:20.00
+rollno:103 name:rahul marks:[25, 50, 75] average:50.00
+rollno:104 name:denish marks:[0, 0, 0] average:0.00
+rollno:105 name:priyank marks:[100, 100, 100] average:100.00

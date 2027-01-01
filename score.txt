@@ -1,0 +1,10 @@
+pp: 100
+dbms: 96
+se: 42
+ds: 43
+maths: 78
+as: 45
+as: 45
+as: 54
+sa: 56
+sa: 64

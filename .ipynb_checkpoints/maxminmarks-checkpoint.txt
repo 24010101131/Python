@@ -1,0 +1,1 @@
+max mark=100min mark=30

@@ -1,0 +1,1 @@
+armstrong number between 12 and 100 is []
